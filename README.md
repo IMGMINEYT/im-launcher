@@ -1,6 +1,6 @@
 # IM Launcher
 
-IM Launcher is an Android launcher for **Minecraft Bedrock Edition**. It puts the things a Bedrock player needs one tap away from the game: one START button, a floating ball that opens an addon library on top of Minecraft, a download manager, a live stream chat bridge, and a small arcade for the minutes in between.
+IM Launcher is an Android launcher for **Bedrock Edition**. It puts the things a Bedrock player needs one tap away from the game: one START button, a floating ball that opens an addon library on top of the game, a download manager, a live stream chat bridge, and a small arcade for the minutes in between.
 
 It is a single APK made and maintained by [IMGMINE](https://www.youtube.com/@imgmine). This repository is its documentation. It does not contain the app, a build of it, or a download link.
 
@@ -28,7 +28,7 @@ It is a single APK made and maintained by [IMGMINE](https://www.youtube.com/@img
 
 | | |
 | --- | --- |
-| What it is | An unofficial companion launcher for Minecraft Bedrock Edition on Android |
+| What it is | An unofficial companion launcher for Bedrock Edition on Android |
 | Platform | Android 5.0 and newer, phones, portrait and landscape |
 | Size | Around 4.4 MB for the app itself |
 | Written in | Java, native Android |
@@ -42,17 +42,17 @@ It is a single APK made and maintained by [IMGMINE](https://www.youtube.com/@img
 | Area | What it does |
 | --- | --- |
 | Starting the game | One START button, and an optional mode that returns you to the session you already had open |
-| Inside the game | A draggable ball that opens a small window over Minecraft: addon library, search, downloads, scanner, commands, seeds, servers, news, developer tools |
+| Inside the game | A draggable ball that opens a small window over the game: addon library, search, downloads, scanner, commands, seeds, servers, news, developer tools |
 | Content | IMGMINE's database and public catalogues (MCPEDL, 9Minecraft, Laby for skins, WiseHosting for seeds) |
 | Downloads | A download manager with parallel downloads, pause and resume, speed, remaining time, history, storage view, offline library |
-| Live streaming | A bridge that reads YouTube, Kick or Twitch live chat and shows it inside Minecraft through a companion addon, with a superchat detector and chat commands |
+| Live streaming | A bridge that reads YouTube, Kick or Twitch live chat and shows it inside the game through a companion addon, with a superchat detector and chat commands |
 | Extras | Three offline games, five themes, twenty languages, a command reference, a coordinate calculator, notifications, backup and restore, an update screen |
 
 ---
 
 ## Screenshots
 
-Everything below is a real capture of the app running on a clean Android device. The gallery is honest about its limits: that device had **no Minecraft installed**, and IM Launcher deliberately runs in a reduced state without it. The floating ball, the small window, the addon browser, the download manager and the games only exist on top of a running game, so they are not in this gallery. Nothing here is a mock-up, a redraw or a staged screen. The screens that could not be captured are described in text further down.
+Everything below is a real capture of the app running on a clean Android device. The gallery is honest about its limits: that device had **no game installed**, and IM Launcher deliberately runs in a reduced state without it. The floating ball, the small window, the addon browser, the download manager and the games only exist on top of a running game, so they are not in this gallery. Nothing here is a mock-up, a redraw or a staged screen. The screens that could not be captured are described in text further down.
 
 The captures were taken from build 68, the version this documentation describes, on a 720 x 1616 Android device, with the app's default Retro theme and English language.
 
@@ -86,11 +86,11 @@ The main screen is deliberately plain, and that is a design decision, not an unf
 
 <img src="images/18-zoom-disclaimer.jpg" width="600" alt="Zoomed: the unofficial app disclaimer">
 
-When Minecraft is missing, START says so instead of failing silently:
+When the game is missing, START says so instead of failing silently:
 
-<img src="images/6-start-no-minecraft.jpg" width="300" alt="Minecraft is not installed message with an OK button">
+<img src="images/6-start-no-minecraft.jpg" width="300" alt="Game not installed message with an OK button">
 
-<img src="images/19-zoom-minecraft-missing.jpg" width="600" alt="Zoomed: the Minecraft is not installed message">
+<img src="images/19-zoom-minecraft-missing.jpg" width="600" alt="Zoomed: the game is not installed message">
 
 ### Stream Chat
 
@@ -142,7 +142,7 @@ Every UI change has to be checked against all five themes. A control that reads 
 
 ### Type and contrast
 
-Headings are bold and name the block under them (THEME, FLOATING BALL, MINECRAFT), on every screen and in both dark and light themes. Body text stays small and quiet. Explanations are not printed next to every button: a description appears when you tap the heading it belongs to. This is a deliberate correction to the usual "helpful" clutter, which on a phone eats the space the content needs.
+Headings are bold and name the block under them (THEME, FLOATING BALL, the game section), on every screen and in both dark and light themes. Body text stays small and quiet. Explanations are not printed next to every button: a description appears when you tap the heading it belongs to. This is a deliberate correction to the usual "helpful" clutter, which on a phone eats the space the content needs.
 
 One thing worth knowing if you are reading the screenshots closely: on the Retro theme the START label sits low-contrast on the green button. It is legible on a phone in daylight, but it is the weakest piece of contrast in the app and it is listed under [Known issues](#known-issues).
 
@@ -156,7 +156,7 @@ One thing worth knowing if you are reading the screenshots closely: on the Retro
 
 ### Motion
 
-Page changes animate, panels expand with a short transition, and the press states are part of the theme rather than a generic ripple. The one rule above all of them is that the app must not make Minecraft stutter: effects that cost frames get simplified or removed, which is why the Liquid Glass background was rebuilt once for exactly that reason.
+Page changes animate, panels expand with a short transition, and the press states are part of the theme rather than a generic ripple. The one rule above all of them is that the app must not make the game stutter: effects that cost frames get simplified or removed, which is why the Liquid Glass background was rebuilt once for exactly that reason.
 
 The press animations and the ball pop run on a hardware layer for the length of the animation and drop back to normal drawing when it ends, so a press does not repaint the panel underneath it.
 
@@ -174,15 +174,15 @@ Three things keep the app smooth on a small phone:
 
 ### Start and session resume
 
-START opens Minecraft Bedrock. With **Direct open Minecraft** switched on in Settings, IM Launcher returns you to the game session you already had open instead of starting a fresh one, so leaving the game to answer a message does not cost you your world.
+START opens Bedrock Edition. With **Direct open** switched on in Settings, IM Launcher returns you to the game session you already had open instead of starting a fresh one, so leaving the game to answer a message does not cost you your world.
 
-<img src="images/29-start-flow.svg" alt="Flow diagram: START, Minecraft check, direct open or fresh launch">
+<img src="images/29-start-flow.svg" alt="Flow diagram: START, game check, direct open or fresh launch">
 
-What you see: one button, one press. If Minecraft is not installed the app says so and does nothing else, instead of opening a launcher shell with no game behind it.
+What you see: one button, one press. If the game is not installed the app says so and does nothing else, instead of opening a launcher shell with no game behind it.
 
 ### The floating ball and the small window
 
-While Minecraft runs, a small draggable ball floats over the game. Tapping it opens a compact window on top of Minecraft, and the window is small on purpose: while it is open, touches go to the window and not to the game behind it, and there is no dark overlay dimming Minecraft. The ball disappears when Minecraft is closed or swiped away.
+While the game runs, a small draggable ball floats over it. Tapping it opens a compact window on top of the game, and the window is small on purpose: while it is open, touches go to the window and not to the game behind it, and there is no dark overlay dimming the game. The ball disappears when the game is closed or swiped away.
 
 Inside the window:
 
@@ -208,7 +208,7 @@ IM Launcher reads IMGMINE's own database and several public Bedrock catalogues. 
 | Laby | single skin search |
 | WiseHosting | Bedrock seeds, with a COPY SEED button |
 
-The list scrolls endlessly, images load with their own progress indicator, a missing image shows a placeholder with a retry, and tapping an image opens it full screen with a close button. Where a catalogue publishes several versions of a file, the app picks the one that matches the Minecraft version installed on the phone and marks entries it cannot support.
+The list scrolls endlessly, images load with their own progress indicator, a missing image shows a placeholder with a retry, and tapping an image opens it full screen with a close button. Where a catalogue publishes several versions of a file, the app picks the one that matches the game version installed on the phone and marks entries it cannot support.
 
 <img src="images/28-addon-flow.svg" alt="Flow diagram: category to list to download to installer to world">
 
@@ -235,15 +235,15 @@ A built-in Bedrock command reference: over a thousand commands, a Daily Use sect
 
 - **Seeds**: Bedrock seeds with an image and a short description, subcategories such as villages, mountains and islands, a COPY SEED button, and the full description behind "?".
 - **Servers**: Bedrock servers with icon, name, live player count and an online indicator.
-- **News**: Minecraft news from public sources, newest first, with images and descriptions. Content gets the space here, not the heading.
+- **News**: game news from public sources, newest first, with images and descriptions. Content gets the space here, not the heading.
 
 ### Developer tools
 
-Bedrock resource tools built into the app with their own interface, so the user never sees a website: the tool takes the input, generates the pack, and the result installs into Minecraft. Bedrock only. Java Edition tools are not exposed, because a tool that cannot produce a working Bedrock result is worse than no tool.
+Bedrock resource tools built into the app with their own interface, so the user never sees a website: the tool takes the input, generates the pack, and the result installs into the game. Bedrock only. Java Edition tools are not exposed, because a tool that cannot produce a working Bedrock result is worse than no tool.
 
 ### Stream chat bridge
 
-The bridge connects the app to a live stream's chat and pushes it into Minecraft through a companion addon. This is the most configurable part of the app, so it is worth walking through the panel in the order it appears.
+The bridge connects the app to a live stream's chat and pushes it into the game through a companion addon. This is the most configurable part of the app, so it is worth walking through the panel in the order it appears.
 
 **Installing the addon.** INSTALL STREAM CHAT ADDON hands the companion addon to Android's installer. The panel then shows whether the addon running in the current world is the right version, which is the most common reason chat looks broken.
 
@@ -271,8 +271,8 @@ The bridge talks to the addon over a local link on the phone, so chat never goes
 
 Three small offline games behind one controller button, with a shared score bar:
 
-- **Block Merge 1000**: a Minecraft styled drag and merge puzzle with a thousand items, merge animations and sounds per theme, power items (Chest, Dynamite, Diamond Pickaxe, Ender Pearl, Golden Apple) and a high score.
-- **Endless Runner**: a miner running through five biomes with animated Minecraft style mobs and obstacles.
+- **Block Merge 1000**: a pixel-art drag and merge puzzle with a thousand items, merge animations and sounds per theme, power items (Chest, Dynamite, Diamond Pickaxe, Ender Pearl, Golden Apple) and a high score.
+- **Endless Runner**: a miner running through five biomes with animated blocky mobs and obstacles.
 - **Challenge Spin**: one SPIN button, a set of spin animations and over a thousand short challenges.
 
 CHANGE GAME switches between them with a short hold and a loading animation. The app opens on Block Merge, and a game resumes where it was left.
@@ -316,7 +316,7 @@ When a new version is published the app shows an update screen with the version,
 
 ### Sponsor slot
 
-This build has no third party ad network. Instead the app can show a short sponsor slot before Minecraft opens, under the button that says **Watch a promo to start**:
+This build has no third party ad network. Instead the app can show a short sponsor slot before the game opens, under the button that says **Watch a promo to start**:
 
 <img src="images/30-promo-flow.svg" alt="Flow diagram: signed config, slot due check, image or video, fallback to plain START">
 
@@ -332,7 +332,7 @@ A promo watched to the end is counted once: the app posts a view to the configur
 
 ### Settings
 
-Settings holds the theme, the language, permissions, notifications, backup and restore, the legal centre (privacy policy, terms, licences), the version and update check, the Direct open Minecraft switch, and a code box for time limited unlocks.
+Settings holds the theme, the language, permissions, notifications, backup and restore, the legal centre (privacy policy, terms, licences), the version and update check, the direct open switch, and a code box for time limited unlocks.
 
 A pending restore is offered inside Settings as its own row. Earlier builds checked for a restore journal as the screen opened and jumped to the backup screen instead, which is why SETTINGS could look like it did nothing; that redirect is gone and a SETTINGS tap always opens Settings.
 
@@ -347,7 +347,7 @@ IM Launcher is a native Android app written in Java. It is a client: it holds no
 | Part | What it does |
 | --- | --- |
 | Main activity | The main screen, START, the Stream Chat panel, the update check |
-| Overlay service | Draws the ball and the small window over Minecraft. Needs display over other apps |
+| Overlay service | Draws the ball and the small window over the game. Needs display over other apps |
 | Addon browser | Categories, search, images, version matching, entry detail |
 | Download manager | Parallel downloads, resume, retry, history, offline library |
 | Scanner | Finds pack files already on the phone and installs them |
@@ -362,7 +362,7 @@ IM Launcher is a native Android app written in Java. It is a client: it holds no
 | Requirement | Detail |
 | --- | --- |
 | Android | 5.0 (API 21) or newer |
-| Minecraft | Bedrock Edition from Google Play. Without it the app opens in its reduced state |
+| The game | Bedrock Edition installed from Google Play. Without it the app opens in its reduced state |
 | Storage | Around 5 MB for the app; addon and world downloads need their own space |
 | Connection | Needed for browsing, downloads, news, the update check and the stream bridge. The games, the command reference and the coordinate calculator work offline |
 | Screen | Built for phone screens, portrait and landscape |
@@ -373,8 +373,8 @@ IM Launcher is a native Android app written in Java. It is a client: it holds no
 
 | Permission | Why the app asks for it | What happens if you say no |
 | --- | --- | --- |
-| Display over other apps | Draws the floating ball and the small window on top of Minecraft | The game still opens normally; the floating window is unavailable |
-| All files access | Lets the scanner and the installer read and write Minecraft's own folders, and import packs you downloaded elsewhere | Downloads and imports are limited to the folders Android gives the app by default |
+| Display over other apps | Draws the floating ball and the small window on top of the game | The game still opens normally; the floating window is unavailable |
+| All files access | Lets the scanner and the installer read and write the game's own folders, and import packs you downloaded elsewhere | Downloads and imports are limited to the folders Android gives the app by default |
 | Notifications | Download progress, update notices and the daily reminder | The app works; you get no notices |
 | Install unknown apps | Lets the update screen hand the downloaded update to Android's installer | Updates have to be installed by hand from a file manager |
 | Internet | Catalogues, images, downloads, news, the update check and the stream bridge | Only the offline features work |
@@ -400,17 +400,17 @@ The whole first run, in order:
 
 ## FAQ
 
-**Is IM Launcher an official Minecraft app?**
-No. IM Launcher is an unofficial companion app made by IMGMINE. It is not affiliated with, endorsed by, or associated with Mojang Studios, Microsoft or Minecraft.
+**Is IM Launcher an official app?**
+No. IM Launcher is an unofficial companion app made by IMGMINE. The licence note at the end of this page is the one place that spells out what that means.
 
-**Do I need Minecraft to use it?**
-For the launcher's main job, yes. Without Minecraft the app opens in a reduced state: START tells you Minecraft is missing, and the floating window, addon browser, download manager and games stay off. The command reference and the coordinate calculator still work.
+**Do I need the game to use it?**
+For the launcher's main job, yes. Without the game installed the app opens in a reduced state: START says the game is missing, and the floating window, addon browser, download manager and games stay off. The command reference and the coordinate calculator still work.
 
 **Does it work with Java Edition?**
 No. Bedrock Edition on Android only.
 
 **Why does it want access to all files?**
-Minecraft keeps worlds, packs and addons in shared storage, and the scanner and installer have to read and write there. Android shows this as "All files access". The app does not upload your files.
+The game keeps worlds, packs and addons in shared storage, and the scanner and installer have to read and write there. Android shows this as "All files access". The app does not upload your files.
 
 **Where do the addons come from?**
 From IMGMINE's own database and from public Bedrock catalogues. IM Launcher does not re-host other people's files; it links to the source and lets Android do the download.
@@ -448,13 +448,13 @@ These are real and observed, not guesses:
 
 - **SETTINGS looked dead on the cloud device used for the screenshots.** The cause was found in the code: the settings screen checked for a restore journal as it opened and, when one existed, launched the backup screen and finished immediately, which looks exactly like nothing happening. That journal is written by the daily automatic backup, so it could affect any phone that had backed up once. The redirect is removed in the current build, so a SETTINGS tap opens Settings and a pending restore is offered inside it. The fix is built but not yet confirmed on a phone.
 - **The START label used to be low contrast on the Retro theme.** It was painted with a fixed cyan to sky-blue gradient whatever sat behind it, about 2.0:1 on green. The label now samples the button's own background and picks whichever of two gradients reads better, so light and mid-tone buttons get the dark one and dark themes keep the look they had.
-- **Minecraft-dependent screens are not in the gallery.** The floating ball, the small window, the addon browser, the download manager, the scanner and the games need a device with Minecraft running. They are described in text here and will be added to the gallery when a phone capture is available.
+- **Game-dependent screens are not in the gallery.** The floating ball, the small window, the addon browser, the download manager, the scanner and the games need a device with the game running. They are described in text here and will be added to the gallery when a phone capture is available.
 
 ---
 
 ## How these screenshots were made
 
-- The app was installed from build 68 on a clean cloud Android device, with no Minecraft and no user data, then driven screen by screen: permissions, language, main screen, START with no game, and the Stream Chat panel with its sections opened one at a time.
+- The app was installed from build 68 on a clean cloud Android device, with no game installed and no user data, then driven screen by screen: permissions, language, main screen, START with no game, and the Stream Chat panel with its sections opened one at a time.
 - Every image in `images/` is a capture from that run. The `zoom-` files are magnified crops of the same captures, made so that small controls read clearly at documentation size. They are crops, not redrawn images.
 - The five SVG files are diagrams drawn for this documentation. They describe flows and are not screenshots.
 - No image in this repository was edited to show something the app did not show.
@@ -467,4 +467,4 @@ IM Launcher is proprietary software made by IMGMINE. This repository contains do
 
 The text and screenshots in this repository are © IMGMINE. You may quote short parts with a link back to this repository. You may not republish the whole of it, or present the app as your own work.
 
-Minecraft is a trademark of Mojang Studios. IM Launcher is an unofficial app and is not affiliated with, endorsed by, or associated with Mojang Studios, Microsoft or Minecraft.
+IM Launcher is an unofficial app. It is not affiliated with, endorsed by, or associated with Mojang or Microsoft, and the game and its trademarks belong to their owners.
