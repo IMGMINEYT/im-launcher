@@ -168,6 +168,10 @@ Three things keep the app smooth on a small phone:
 - **Animations get a hardware layer**, as described under Motion.
 - **Nothing is allowed to lag the game.** Effects that cannot hold their frame budget are simplified rather than kept for looks.
 
+### Wording
+
+The app talks about the game, not the brand. Buttons, headings, permission notes, settings rows and the stream chat panel say **Bedrock** or **the game** instead of the product name, and that pass covered all twenty languages rather than English alone, because a half-translated interface reads worse than a plainly worded one. The only places the name is kept are the attribution line, the legal terms section and a third-party catalogue's own label, which are legal text and someone else's name respectively.
+
 ---
 
 ## Features in detail
@@ -434,7 +438,8 @@ Version name **1.0.0**, versionCode **68** is the build this documentation descr
 | --- | --- | --- |
 | 1.0.0, versionCode 68 | 15 December 2026 | The published build. No ad network in the app, the sponsor slot delivered in the signed config, and the security and stability work from builds 60 to 67 |
 | 1.0.0, versionCode 69 | 15 December 2026 | Hardening test build. Same package and version name, installs over 68 and keeps its data |
-| 1.0.0, later test builds | 15 December 2026 | Language pass made one-shot, START label contrast fixed, promo wording and completed-view reporting, press animations on a hardware layer, settings restore redirect removed |
+| 1.0.0, later test builds | 15 December 2026 | Language pass made one-shot, START label contrast fixed, promo wording and completed-view reporting, press animations on a hardware layer |
+| 1.0.0, current test builds | 16 December 2026 | Settings restore redirect removed at both sites, on create and on resume, and verified in the decoded APK. Wording pass across the user-facing strings, 144 distinct changes with the translations included |
 | 1.0.0, versionCode 59 | 8 December 2026 | The build users had before 68: one controller button after News, full screen games, own pixel-art items |
 | 1.0.0, versionCodes 45 to 58 | 4 to 8 December 2026 | Internal test builds on the way to 59 |
 
@@ -446,7 +451,7 @@ Only 59 and 68 were published to users. The rows above them are test builds, lis
 
 These are real and observed, not guesses:
 
-- **SETTINGS looked dead on the cloud device used for the screenshots.** The cause was found in the code: the settings screen checked for a restore journal as it opened and, when one existed, launched the backup screen and finished immediately, which looks exactly like nothing happening. That journal is written by the daily automatic backup, so it could affect any phone that had backed up once. The redirect is removed in the current build, so a SETTINGS tap opens Settings and a pending restore is offered inside it. The fix is built but not yet confirmed on a phone.
+- **SETTINGS looked dead on the cloud device used for the screenshots.** The cause was in the code: the settings screen checked for a recovery record as it opened and, when one existed, launched the backup screen and finished, which looks exactly like nothing happening. It did it in two places, when the screen was created and again when it resumed, and the record is written by the daily automatic backup, so it could hit any phone that had backed up once. Both redirects are removed in the current build, and the shipped APK was decoded to confirm the settings screen no longer references the backup screen at all. The app still offers the restore prompt once when it starts, and the RESTORE A BACKUP row inside Settings. Confirmed in the build, not yet confirmed on a phone.
 - **The START label used to be low contrast on the Retro theme.** It was painted with a fixed cyan to sky-blue gradient whatever sat behind it, about 2.0:1 on green. The label now samples the button's own background and picks whichever of two gradients reads better, so light and mid-tone buttons get the dark one and dark themes keep the look they had.
 - **Game-dependent screens are not in the gallery.** The floating ball, the small window, the addon browser, the download manager, the scanner and the games need a device with the game running. They are described in text here and will be added to the gallery when a phone capture is available.
 
