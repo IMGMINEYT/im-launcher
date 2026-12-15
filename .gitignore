@@ -1,0 +1,25 @@
+# Build outputs (this repo is documentation only, but the app's build tree
+# must never be committed here if source is ever added)
+build/
+*/build/
+.gradle/
+app/release/
+*.apk
+*.aab
+*.ap_
+*.apks
+*.dex
+*.class
+*.jar
+
+# Signing material never belongs in this repo
+*.jks
+*.keystore
+local.properties
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
