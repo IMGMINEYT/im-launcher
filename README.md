@@ -158,6 +158,16 @@ One thing worth knowing if you are reading the screenshots closely: on the Retro
 
 Page changes animate, panels expand with a short transition, and the press states are part of the theme rather than a generic ripple. The one rule above all of them is that the app must not make Minecraft stutter: effects that cost frames get simplified or removed, which is why the Liquid Glass background was rebuilt once for exactly that reason.
 
+The press animations and the ball pop run on a hardware layer for the length of the animation and drop back to normal drawing when it ends, so a press does not repaint the panel underneath it.
+
+### Performance
+
+Three things keep the app smooth on a small phone:
+
+- **The language pass runs once.** The app used to re-apply the chosen language on every pre-draw pass across the whole view tree, and every rewrite forces a layout pass. On English that cost little; on any other language it ran every frame. It is now a one-shot pass, and the activity rebuild happens only when the picker callback asks for it. This was the cause of a reported stutter and it is fixed.
+- **Animations get a hardware layer**, as described under Motion.
+- **Nothing is allowed to lag the game.** Effects that cannot hold their frame budget are simplified rather than kept for looks.
+
 ---
 
 ## Features in detail
@@ -271,7 +281,12 @@ CHANGE GAME switches between them with a short hold and a loading animation. The
 
 Five themes, each with its own background, buttons, switches, logo, loading animation, press animation and sound: Dark, White, Liquid Glass, Fun and Retro. Rounded panels can be switched on or off independently of the theme. A theme can be unlocked for a timed period rather than bought.
 
-The 24-hour rule is still there: apart from Dark, which is always available, a theme unlocks once a theme-rank worth of waiting has passed, 24 hours per step, counted from the install's own base time so changing the phone clock does not hand out unlocks.
+Themes are locked until they are unlocked, and there are two ways to unlock one:
+
+- **Watch a promo to the end.** The promo screen is the same one the sponsor slot uses, and a completed view unlocks the theme immediately.
+- **Wait.** If no promo is configured or available, the original wait applies: 24 hours per theme rank, counted from the install's own base time so changing the phone clock does not hand out unlocks. A theme can never become permanently unreachable just because no promo is running.
+
+Whichever theme is active keeps working. If the active theme is somehow not unlocked, the app falls back to Dark rather than leaving you on a locked one.
 
 ### Language
 
@@ -301,20 +316,25 @@ When a new version is published the app shows an update screen with the version,
 
 ### Sponsor slot
 
-This build has no third party ad network. Instead the app can show one short sponsor slot before Minecraft opens:
+This build has no third party ad network. Instead the app can show a short sponsor slot before Minecraft opens, under the button that says **Watch a promo to start**:
 
 <img src="images/30-promo-flow.svg" alt="Flow diagram: signed config, slot due check, image or video, fallback to plain START">
 
-- an image or banner, held for ten seconds, with a small circular countdown in the corner that becomes a close button when the countdown ends
-- a video of up to fifteen seconds, which plays through and then opens the game
+- an image or banner, held for the configured time, with a small circular countdown in the corner that becomes a close button when the countdown ends
+- a video, which plays through and then opens the game
 - muted by default; tapping the image or video opens the sponsor's link
 - shown only when a slot is due; every failure (no slot, offline, expired, wrong file) falls back to a plain START with no delay
+- the config can carry several active promos and the app is served one of them in rotation, so the same creative is not shown on every launch
 
 The slot arrives inside the app's signed configuration, so it cannot be swapped for something else without breaking the signature the app already checks.
+
+A promo watched to the end is counted once: the app posts a view to the configuration service with the promo id, the time, a random install id and a nonce. No account, no personal data, nothing else. See [Privacy](#privacy).
 
 ### Settings
 
 Settings holds the theme, the language, permissions, notifications, backup and restore, the legal centre (privacy policy, terms, licences), the version and update check, the Direct open Minecraft switch, and a code box for time limited unlocks.
+
+A pending restore is offered inside Settings as its own row. Earlier builds checked for a restore journal as the screen opened and jumped to the backup screen instead, which is why SETTINGS could look like it did nothing; that redirect is gone and a SETTINGS tap always opens Settings.
 
 ---
 
@@ -373,6 +393,7 @@ The whole first run, in order:
 - Files on the phone are only read when the scanner or an import runs, and nothing is uploaded unless a button is pressed for it.
 - Downloads and installed packs stay on the phone.
 - The stream bridge sends chat only to and from the platform you connected.
+- When a promo is watched to the end, one view report goes to the configuration service: the promo id, the time, a random install id generated on the phone and a random nonce. No account, no device identifiers, no location, nothing that identifies you.
 - The app's own data (settings, history, high scores) stays on the device and is included in the backup file if you make one.
 
 ---
@@ -407,13 +428,17 @@ It works on phones. It did not respond on the clean cloud device used for these 
 
 ## Version history
 
-| Build | Date | What changed |
-| --- | --- | --- |
-| 1.0.0, build 68 | 15 December 2026 | Current documentation target. Removes the ad network from the app, adds the sponsor slot in the signed config, and carries the security and stability fixes from builds 60 to 67 |
-| 1.0.0, build 59 | 8 December 2026 | The build published to users before 68: one controller button after News, full screen games, own pixel-art items |
-| 1.0.0, builds 45 to 58 | 4 to 8 December 2026 | Internal test builds on the way to 59 |
+Version name **1.0.0**, versionCode **68** is the build this documentation describes. Everything here is written against what that build and the test builds after it contain.
 
-Only the builds listed as published were available to users. Everything else in this table is a build number, not a release note.
+| Build | Date | What it is |
+| --- | --- | --- |
+| 1.0.0, versionCode 68 | 15 December 2026 | The published build. No ad network in the app, the sponsor slot delivered in the signed config, and the security and stability work from builds 60 to 67 |
+| 1.0.0, versionCode 69 | 15 December 2026 | Hardening test build. Same package and version name, installs over 68 and keeps its data |
+| 1.0.0, later test builds | 15 December 2026 | Language pass made one-shot, START label contrast fixed, promo wording and completed-view reporting, press animations on a hardware layer, settings restore redirect removed |
+| 1.0.0, versionCode 59 | 8 December 2026 | The build users had before 68: one controller button after News, full screen games, own pixel-art items |
+| 1.0.0, versionCodes 45 to 58 | 4 to 8 December 2026 | Internal test builds on the way to 59 |
+
+Only 59 and 68 were published to users. The rows above them are test builds, listed so the numbers mean something, not release notes.
 
 ---
 
@@ -421,8 +446,8 @@ Only the builds listed as published were available to users. Everything else in 
 
 These are real and observed, not guesses:
 
-- **SETTINGS does not respond on the cloud device used for the screenshots.** The button is present, clickable and receives the tap, the rest of the screen keeps working, and nothing opens and nothing crashes. It may be the device's gesture strip eating the touch near the status bar, or a bug in this build. It is unverified on a phone and it is the first thing to check on one.
-- **The START label is low contrast on the Retro theme.** Dark teal on green, legible but weak. It may read better on a phone than on the emulator.
+- **SETTINGS looked dead on the cloud device used for the screenshots.** The cause was found in the code: the settings screen checked for a restore journal as it opened and, when one existed, launched the backup screen and finished immediately, which looks exactly like nothing happening. That journal is written by the daily automatic backup, so it could affect any phone that had backed up once. The redirect is removed in the current build, so a SETTINGS tap opens Settings and a pending restore is offered inside it. The fix is built but not yet confirmed on a phone.
+- **The START label used to be low contrast on the Retro theme.** It was painted with a fixed cyan to sky-blue gradient whatever sat behind it, about 2.0:1 on green. The label now samples the button's own background and picks whichever of two gradients reads better, so light and mid-tone buttons get the dark one and dark themes keep the look they had.
 - **Minecraft-dependent screens are not in the gallery.** The floating ball, the small window, the addon browser, the download manager, the scanner and the games need a device with Minecraft running. They are described in text here and will be added to the gallery when a phone capture is available.
 
 ---
