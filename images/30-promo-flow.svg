@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="760" fill="#14181f"/>
+<text x="40" y="58" fill="#e8edf5" font-size="26" font-weight="700">Sponsor slot before the game</text>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#5cc46a"/></marker></defs>
+<rect x="60" y="110" width="320" height="90" rx="12" fill="#1b2430" stroke="#5b9bd5" stroke-width="2"/>
+<text x="220.0" y="147.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Signed configuration</text>
+<text x="220.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">fetched and signature checked</text>
+<rect x="420" y="110" width="320" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="580.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Slot due?</text>
+<text x="580.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">time and cooldown</text>
+<text x="580.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">cooldown 2 h by default</text>
+<rect x="420" y="260" width="320" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="580.0" y="286.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">No slot</text>
+<text x="580.0" y="308.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">plain START</text>
+<text x="580.0" y="332" fill="#9fb0c4" font-size="13" text-anchor="middle">no delay, no placeholder</text>
+<rect x="60" y="260" width="320" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="220.0" y="297.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Image or video</text>
+<text x="220.0" y="332" fill="#9fb0c4" font-size="13" text-anchor="middle">max 12 MB, video max 15 s</text>
+<rect x="60" y="410" width="320" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="220.0" y="436.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Countdown 10 s</text>
+<text x="220.0" y="458.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">tap opens the link</text>
+<text x="220.0" y="482" fill="#9fb0c4" font-size="13" text-anchor="middle">muted, skip after 5 s</text>
+<rect x="420" y="410" width="320" height="90" rx="12" fill="#2a1b1b" stroke="#e05a4f" stroke-width="2"/>
+<text x="580.0" y="436.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Any failure</text>
+<text x="580.0" y="458.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">falls back to START</text>
+<text x="580.0" y="482" fill="#9fb0c4" font-size="13" text-anchor="middle">offline, expired, bad file</text>
+<rect x="760" y="410" width="180" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="850.0" y="444.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Minecraft</text>
+<text x="850.0" y="466.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">opens</text>
+<line x1="380" y1="155" x2="418" y2="155" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="570" y1="200" x2="570" y2="258" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="524.0" y="215.0" width="92" height="24" rx="6" fill="#14181f"/>
+<text x="570.0" y="232.0" fill="#9fb0c4" font-size="12" text-anchor="middle">not due</text>
+<line x1="360" y1="305" x2="358" y2="410" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="210" y1="355" x2="210" y2="408" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="220" y1="500" x2="758" y2="500" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="580" y1="455" x2="758" y2="455" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="760" fill="#14181f"/>
+<text x="40" y="58" fill="#e8edf5" font-size="26" font-weight="700">Install and first launch</text>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#5cc46a"/></marker></defs>
+<rect x="60" y="110" width="260" height="90" rx="12" fill="#1b2430" stroke="#5b9bd5" stroke-width="2"/>
+<text x="190.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Download the APK</text>
+<text x="190.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle"></text>
+<text x="190.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">outside Play, direct build</text>
+<rect x="380" y="110" width="260" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="510.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Open the APK</text>
+<text x="510.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Android installer</text>
+<text x="510.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">tap Install</text>
+<rect x="700" y="110" width="220" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="810.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">IM Launcher</text>
+<text x="810.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">opens</text>
+<text x="810.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">first run</text>
+<rect x="700" y="250" width="220" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="810.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Permission</text>
+<text x="810.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">explainer</text>
+<text x="810.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">CONTINUE or SKIP</text>
+<rect x="380" y="250" width="260" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="510.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Android asks</text>
+<text x="510.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">each permission</text>
+<text x="510.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">can be refused</text>
+<rect x="60" y="250" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="190.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Language picker</text>
+<text x="190.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">20 languages</text>
+<text x="190.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">English / Hinglish first</text>
+<rect x="60" y="390" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="190.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Main screen</text>
+<text x="190.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">START + STREAM CHAT</text>
+<text x="190.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">reduced state without Minecraft</text>
+<rect x="380" y="390" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="510.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Floating ball</text>
+<text x="510.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">over Minecraft</text>
+<text x="510.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">needs Display over other apps</text>
+<rect x="700" y="390" width="220" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="810.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Addon library</text>
+<text x="810.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">small window</text>
+<text x="810.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">needs the ball</text>
+<line x1="320" y1="155" x2="378" y2="155" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="640" y1="155" x2="698" y2="155" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="810" y1="200" x2="810" y2="248" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="698" y1="295" x2="642" y2="295" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="378" y1="295" x2="322" y2="295" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="190" y1="340" x2="190" y2="388" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="322" y1="435" x2="378" y2="435" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="304.0" y="421.0" width="92" height="24" rx="6" fill="#14181f"/>
+<text x="350.0" y="438.0" fill="#9fb0c4" font-size="12" text-anchor="middle">needs Minecraft</text>
+<line x1="642" y1="435" x2="698" y2="435" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

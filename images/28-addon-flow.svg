@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="760" fill="#14181f"/>
+<text x="40" y="58" fill="#e8edf5" font-size="26" font-weight="700">Addon import: browse to world</text>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#5cc46a"/></marker></defs>
+<rect x="60" y="110" width="260" height="90" rx="12" fill="#1b2430" stroke="#5b9bd5" stroke-width="2"/>
+<text x="190.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Pick a category</text>
+<text x="190.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">ALL, ADDONS, WORLDS…</text>
+<text x="190.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">in the small window</text>
+<rect x="380" y="110" width="260" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="510.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">List loads</text>
+<text x="510.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">banner, name, blurb</text>
+<text x="510.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">infinite scroll, retry on missing image</text>
+<rect x="700" y="110" width="220" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="810.0" y="136.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Tap an entry</text>
+<text x="810.0" y="158.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">? for full text</text>
+<text x="810.0" y="182" fill="#9fb0c4" font-size="13" text-anchor="middle">version matched to your Minecraft</text>
+<rect x="700" y="250" width="220" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="810.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Download</text>
+<text x="810.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">direct from the source</text>
+<text x="810.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">pause, resume, retry</text>
+<rect x="380" y="250" width="260" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="510.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Download manager</text>
+<text x="510.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">progress, speed, ETA</text>
+<text x="510.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">three at a time</text>
+<rect x="60" y="250" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="190.0" y="276.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Android installer</text>
+<text x="190.0" y="298.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">opens the pack</text>
+<text x="190.0" y="322" fill="#9fb0c4" font-size="13" text-anchor="middle">one tap install</text>
+<rect x="60" y="390" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="190.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Pack is in</text>
+<text x="190.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Minecraft storage</text>
+<text x="190.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">enable it in the world</text>
+<rect x="380" y="390" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="510.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Scanner</text>
+<text x="510.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">finds packs already on the phone</text>
+<text x="510.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">.mcaddon .mcpack .mcworld</text>
+<rect x="700" y="390" width="220" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="810.0" y="416.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Offline library</text>
+<text x="810.0" y="438.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">history + storage</text>
+<text x="810.0" y="462" fill="#9fb0c4" font-size="13" text-anchor="middle">install, share, delete</text>
+<line x1="320" y1="155" x2="378" y2="155" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="640" y1="155" x2="698" y2="155" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="810" y1="200" x2="810" y2="248" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="698" y1="295" x2="642" y2="295" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="378" y1="295" x2="322" y2="295" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="190" y1="340" x2="190" y2="388" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="322" y1="435" x2="378" y2="435" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="304.0" y="421.0" width="92" height="24" rx="6" fill="#14181f"/>
+<text x="350.0" y="438.0" fill="#9fb0c4" font-size="12" text-anchor="middle">files from WhatsApp, browser, file manager</text>
+<line x1="642" y1="435" x2="698" y2="435" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

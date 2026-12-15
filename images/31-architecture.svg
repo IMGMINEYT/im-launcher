@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="620" fill="#14181f"/>
+<text x="40" y="58" fill="#e8edf5" font-size="26" font-weight="700">How the parts fit together</text>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#5cc46a"/></marker></defs>
+<rect x="40" y="120" width="280" height="110" rx="12" fill="#1b2430" stroke="#5b9bd5" stroke-width="2"/>
+<text x="180.0" y="156.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">IM Launcher app</text>
+<text x="180.0" y="178.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Java, native Android</text>
+<text x="180.0" y="212" fill="#9fb0c4" font-size="13" text-anchor="middle">one APK</text>
+<rect x="380" y="120" width="260" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="510.0" y="157.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Overlay service</text>
+<text x="510.0" y="192" fill="#9fb0c4" font-size="13" text-anchor="middle">floating ball + small window</text>
+<rect x="700" y="120" width="240" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="820.0" y="157.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Download manager</text>
+<text x="820.0" y="192" fill="#9fb0c4" font-size="13" text-anchor="middle">direct downloads</text>
+<rect x="40" y="300" width="280" height="90" rx="12" fill="#2b2517" stroke="#e0b23c" stroke-width="2"/>
+<text x="180.0" y="337.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Signed config</text>
+<text x="180.0" y="372" fill="#9fb0c4" font-size="13" text-anchor="middle">promo slot, legal pages</text>
+<rect x="380" y="300" width="260" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="510.0" y="337.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Stream bridge</text>
+<text x="510.0" y="372" fill="#9fb0c4" font-size="13" text-anchor="middle">local link to the addon</text>
+<rect x="700" y="300" width="240" height="90" rx="12" fill="#1b2a20" stroke="#5cc46a" stroke-width="2"/>
+<text x="820.0" y="337.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Companion addon</text>
+<text x="820.0" y="372" fill="#9fb0c4" font-size="13" text-anchor="middle">inside Minecraft</text>
+<rect x="40" y="480" width="280" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="180.0" y="517.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Public catalogues</text>
+<text x="180.0" y="552" fill="#9fb0c4" font-size="13" text-anchor="middle">MCPEDL, 9Minecraft, Laby, WiseHosting</text>
+<rect x="380" y="480" width="260" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="510.0" y="517.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">IMGMINE database</text>
+<text x="510.0" y="552" fill="#9fb0c4" font-size="13" text-anchor="middle">addons uploaded by the bot</text>
+<rect x="700" y="480" width="240" height="90" rx="12" fill="#1e232b" stroke="#46536b" stroke-width="2"/>
+<text x="820.0" y="506.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">YouTube / Kick</text>
+<text x="820.0" y="528.0" fill="#f2f6fb" font-size="17" font-weight="600" text-anchor="middle">Twitch chat</text>
+<text x="820.0" y="552" fill="#9fb0c4" font-size="13" text-anchor="middle">read only</text>
+<line x1="322" y1="165" x2="378" y2="165" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="642" y1="165" x2="698" y2="165" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="180" y1="232" x2="180" y2="298" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="322" y1="345" x2="378" y2="345" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="642" y1="345" x2="698" y2="345" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="180" y1="392" x2="180" y2="478" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="322" y1="525" x2="378" y2="525" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="642" y1="525" x2="698" y2="525" stroke="#5cc46a" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>
